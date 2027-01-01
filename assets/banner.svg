@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Lucas Aprigio, Engenheiro de Software</title>
+<desc id="d">Fluxo de trabalho: pedido, código, QA e entrega</desc>
+<defs>
+<radialGradient id="g" cx="85%" cy="0%" r="90%"><stop offset="0" stop-color="#1d4f63"/><stop offset="1" stop-color="#0e1726" stop-opacity="0"/></radialGradient>
+<pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".07"/></pattern>
+<clipPath id="c"><rect width="1200" height="360" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,'SF Mono',Menlo,monospace;font-size:19px;fill:#dbe7f0}
+.r{fill:none;stroke:#ffb454;stroke-width:2.5;stroke-dasharray:6 10;animation:a 1.6s linear infinite}
+.n{fill:#15243a;stroke:#3b5873;stroke-width:1.5}
+.ok{fill:none;stroke:#5ee0b5;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+@keyframes a{to{stroke-dashoffset:-32}}
+@media (prefers-reduced-motion:reduce){.r{animation:none}}
+</style>
+<g clip-path="url(#c)"><rect width="1200" height="360" fill="#0e1726"/><rect width="1200" height="360" fill="url(#g)"/><rect width="1200" height="360" fill="url(#p)"/></g>
+<text x="64" y="112" font-size="68" font-weight="700" fill="#fff" letter-spacing="-1.5">Lucas Aprigio</text>
+<text x="66" y="158" font-size="27" fill="#ffb454">Engenheiro de Software</text>
+<text x="66" y="196" font-size="22" fill="#a9bccb">Sistemas corporativos, integrações financeiras e IA para desenvolvimento e QA</text>
+<path class="r" d="M236 277H346M516 277H626M796 277H906"/>
+<g><rect class="n" x="66" y="248" width="170" height="58" rx="12"/><text class="m" x="151" y="283" text-anchor="middle">pedido</text>
+<rect class="n" x="346" y="248" width="170" height="58" rx="12"/><text class="m" x="431" y="283" text-anchor="middle">código</text>
+<rect class="n" x="626" y="248" width="170" height="58" rx="12"/><text class="m" x="711" y="283" text-anchor="middle">QA</text>
+<rect class="n" x="906" y="248" width="220" height="58" rx="12" style="stroke:#5ee0b5"/><path class="ok" d="M938 277l8 8 15-17"/><text class="m" x="1032" y="283" text-anchor="middle">entrega</text></g>
+</svg>

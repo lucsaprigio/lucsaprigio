@@ -1,135 +1,150 @@
-<h1 align="center">Lucas Aprigio 👋</h1>
-
 <p align="center">
-  Engenheiro de Software • Delphi • Go • TypeScript • Node.js • IA aplicada a desenvolvimento e QA
+  <img src="assets/banner.svg" width="100%" alt="Lucas Aprigio, Engenheiro de Software. Sistemas corporativos, integrações financeiras e IA para desenvolvimento e QA." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lucsaprigio&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://linkedin.com/in/lucsaprigio"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:lucas.zxcs1@gmail.com"><img src="https://img.shields.io/badge/E--mail-15243A?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lucsaprigio&color=15243A&style=for-the-badge&label=visitas" alt="Visitas ao perfil" />
 </p>
 
----
+Desenvolvo sistemas corporativos em **Delphi**, APIs em **Go** e **NestJS**, aplicações web e desktop com **React** e **Electron** e apps mobile com **React Native/Expo**. Tenho experiência sólida em ERP e em integrações bancárias com **Sicredi** e **Sicoob**.
 
-## 🚀 Sobre mim
+Hoje também crio ferramentas de **IA para desenvolvimento e QA**: agentes que leem a alteração, testam o sistema e entregam um relatório.
 
-Engenheiro de Software com foco em sistemas corporativos e integrações financeiras. Trabalho com **Delphi** para sistemas legados e novos, **Go** e **NestJS** para APIs robustas e de alta performance, **React** e **Electron** para aplicações web e desktop, e **React Native/Expo** para mobile. Tenho experiência sólida em integrações com APIs bancárias (Sicredi e Sicoob) e sistemas ERP. Também já desenvolvi em **Java com Spring Boot** uma aplicação de organização de XML, utilizando **JasperReports** para impressão de relatórios, **JWT** para autenticação e **RabbitMQ** para filas e envio por e-mail de XMLs compactados.
+## Projetos em destaque
 
-Hoje também desenvolvo ferramentas com **IA para desenvolvimento e QA**: criei um servidor **MCP** que testa APIs, sites e sistemas desktop, e o **Dev Agents**, app desktop que reúne agentes, repositórios e chamadas no mesmo lugar.
-
----
-
-## 💡 Projetos em destaque
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🤖 Dev Agents
-App desktop para Windows e Mac que reúne em uma janela as conversas com o Claude Code por projeto, as chamadas da equipe, branches, diffs, terminal e base de conhecimento. As sessões também podem ser acompanhadas e aprovadas pelo celular, na mesma rede.
 
-**Stack:** Electron, React 19, TypeScript, Vite, Tailwind CSS, Zustand, Radix UI, Monaco Editor, xterm.js, Claude Agent SDK e MCP.
+App desktop para Windows e Mac que reúne conversas com o Claude Code, chamadas da equipe, branches, diffs e terminal.
 
-Inclui uma central de aprendizado em **Python** (scikit-learn e pandas), treinada com o histórico de chamadas para estimar prazo e indicar chamadas parecidas e arquivos que devem mudar.
+- Sessões acompanhadas e aprovadas pelo celular, na mesma rede
+- Base de conhecimento compartilhada pela equipe
+- Modelos treinados com o histórico de chamadas, para estimar prazo e achar casos parecidos
+
+**Stack:** Electron · React 19 · TypeScript · Tailwind CSS · Zustand · Monaco Editor · Claude Agent SDK · MCP · Python · scikit-learn
+
+</td>
+<td width="50%" valign="top">
 
 ### 🧪 QA com agentes de IA
-Servidor MCP que já vem no Dev Agents e também funciona em outros clientes MCP. O trabalho é dividido entre dois agentes:
 
-- **Analista:** lê o pedido e o diff e escreve a demanda de teste, com critérios verificáveis.
-- **QA:** executa a demanda e fecha com um relatório. Ela só é aprovada se todos os critérios foram testados e passaram.
+Servidor MCP com dois agentes: o **analista** transforma o pedido e o diff em critérios de teste, e o **QA** executa e fecha o relatório.
 
-O que ele testa:
+- **APIs:** tempo de resposta medido e collections do Postman
+- **Web:** navegação em um Chrome próprio
+- **Desktop:** sistemas Delphi operados pela tela, sem tomar o mouse
+- **Banco:** conferência somente leitura
 
-- **APIs:** chamadas HTTP com tempo de resposta medido, e geração de collections do Postman e arquivos `.http`.
-- **Web:** navegação em um Chrome próprio, com Playwright.
-- **Desktop:** sistemas Windows (Delphi/VCL) operados pela tela, sem tomar o mouse de quem está usando a máquina.
-- **Banco:** conferência no SQL Server, somente leitura.
+**Stack:** Node.js · MCP SDK · Playwright · SQL Server · Zod · C#
 
-**Stack:** Node.js, JavaScript, MCP SDK, Playwright, SQL Server, Zod e C# (agente de desktop).
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🏷️ Sistema de criação de etiquetas com IA
+### 🏷️ Criação de etiquetas com IA
+
 Sistema desktop para a indústria de etiquetas, desenvolvido em equipe, com geração de texto e imagem por IA, fichas técnicas, precificação e relatórios em PDF.
 
-**Stack:** NestJS, Prisma, SQL Server, Socket.IO, React 19, Electron, TanStack Query, Tailwind CSS, APIs do Gemini e da OpenAI, Jest, e Go com SQLite no painel de uso.
+**Stack:** NestJS · Prisma · SQL Server · Socket.IO · React 19 · Electron · Gemini · OpenAI · Go · SQLite
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🛠️ Stack Tecnológico
+### 📄 Organizador de XML
 
-### Backend & Desktop
-![Delphi](https://img.shields.io/badge/Delphi-XE7%2B-EE1F35?style=for-the-badge&logo=delphi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+Aplicação que organiza arquivos XML, imprime relatórios e envia os XMLs compactados por e-mail, usando filas.
 
-### Web, Mobile & Desktop
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+**Stack:** Java · Spring Boot · JasperReports · JWT · RabbitMQ
 
-### Node & Frameworks
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+</td>
+</tr>
+</table>
 
-### IA & Agentes
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![Claude Agent SDK](https://img.shields.io/badge/Claude%20Agent%20SDK-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+## Stack
 
-### QA & Testes
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Node Test Runner](https://img.shields.io/badge/Node%20Test%20Runner-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<table>
+<tr>
+<td width="200"><b>Backend</b></td>
+<td>
+<img alt="Delphi XE7+" src="https://img.shields.io/badge/Delphi%20XE7%2B-15243A?style=flat-square&logo=delphi&logoColor=EE1F35" />
+<img alt="Go" src="https://img.shields.io/badge/Go-15243A?style=flat-square&logo=go&logoColor=00ADD8" />
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-15243A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+<img alt="NestJS" src="https://img.shields.io/badge/NestJS-15243A?style=flat-square&logo=nestjs&logoColor=E0234E" />
+<img alt="Java" src="https://img.shields.io/badge/Java-15243A?style=flat-square&logo=openjdk&logoColor=ED8B00" />
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-15243A?style=flat-square&logo=springboot&logoColor=6DB33F" />
+<img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-15243A?style=flat-square&logo=rabbitmq&logoColor=FF6600" />
+<img alt="JWT" src="https://img.shields.io/badge/JWT-15243A?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+<img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-15243A?style=flat-square&logo=socketdotio&logoColor=white" />
+</td>
+</tr>
+<tr>
+<td width="200"><b>Web, mobile e desktop</b></td>
+<td>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-15243A?style=flat-square&logo=typescript&logoColor=3178C6" />
+<img alt="React" src="https://img.shields.io/badge/React-15243A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img alt="React Native" src="https://img.shields.io/badge/React%20Native-15243A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img alt="Expo" src="https://img.shields.io/badge/Expo-15243A?style=flat-square&logo=expo&logoColor=white" />
+<img alt="Electron" src="https://img.shields.io/badge/Electron-15243A?style=flat-square&logo=electron&logoColor=9FEAF9" />
+<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-15243A?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+<img alt="Vite" src="https://img.shields.io/badge/Vite-15243A?style=flat-square&logo=vite&logoColor=9499FF" />
+</td>
+</tr>
+<tr>
+<td width="200"><b>IA e agentes</b></td>
+<td>
+<img alt="MCP" src="https://img.shields.io/badge/MCP-15243A?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+<img alt="Claude Agent SDK" src="https://img.shields.io/badge/Claude%20Agent%20SDK-15243A?style=flat-square&logo=claude&logoColor=D97757" />
+<img alt="Gemini API" src="https://img.shields.io/badge/Gemini%20API-15243A?style=flat-square&logo=googlegemini&logoColor=8E75B2" />
+<img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-15243A?style=flat-square" />
+<img alt="Python" src="https://img.shields.io/badge/Python-15243A?style=flat-square&logo=python&logoColor=FFD43B" />
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-15243A?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
+</td>
+</tr>
+<tr>
+<td width="200"><b>QA e testes</b></td>
+<td>
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-15243A?style=flat-square" />
+<img alt="Jest" src="https://img.shields.io/badge/Jest-15243A?style=flat-square&logo=jest&logoColor=E5536B" />
+<img alt="Node Test Runner" src="https://img.shields.io/badge/Node%20Test%20Runner-15243A?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
+<img alt="Postman" src="https://img.shields.io/badge/Postman-15243A?style=flat-square&logo=postman&logoColor=FF6C37" />
+</td>
+</tr>
+<tr>
+<td width="200"><b>Dados e relatórios</b></td>
+<td>
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-15243A?style=flat-square" />
+<img alt="Prisma" src="https://img.shields.io/badge/Prisma-15243A?style=flat-square&logo=prisma&logoColor=white" />
+<img alt="JasperReports" src="https://img.shields.io/badge/JasperReports-15243A?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="200"><b>Integrações financeiras</b></td>
+<td>
+<img alt="API Sicredi" src="https://img.shields.io/badge/API%20Sicredi-15243A?style=flat-square" />
+<img alt="API Sicoob" src="https://img.shields.io/badge/API%20Sicoob-15243A?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="200"><b>Ferramentas</b></td>
+<td>
+<img alt="Git" src="https://img.shields.io/badge/Git-15243A?style=flat-square&logo=git&logoColor=F05032" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-15243A?style=flat-square&logo=docker&logoColor=2496ED" />
+</td>
+</tr>
+</table>
 
-### Relatórios, Auth & Mensageria
-![JasperReports](https://img.shields.io/badge/JasperReports-CC0000?style=for-the-badge&logo=jasperreports&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-### Integrações Financeiras
-![Sicredi](https://img.shields.io/badge/API%20Sicredi-009B3A?style=for-the-badge)
-![Sicoob](https://img.shields.io/badge/API%20Sicoob-003087?style=for-the-badge)
-
-### Ferramentas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucsaprigio&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucsaprigio&layout=compact&langs_count=7&theme=tokyonight"/>
-</p>
-
----
-
-## 🐍 Contribuições
+## Contribuições
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucsaprigio/lucsaprigio/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucsaprigio/lucsaprigio/output/github-contribution-grid-snake.svg">
-    <img alt="snake animation" src="https://raw.githubusercontent.com/lucsaprigio/lucsaprigio/output/github-contribution-grid-snake.svg">
+    <img alt="Gráfico de contribuições no GitHub" src="https://raw.githubusercontent.com/lucsaprigio/lucsaprigio/output/github-contribution-grid-snake.svg">
   </picture>
-</p>
-
----
-
-## 📫 Contato
-
-<p align="center">
-  <a href="mailto:lucas.zxcs1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/lucsaprigio" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
 </p>
